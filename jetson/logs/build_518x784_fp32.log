@@ -1,0 +1,150 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v101602] [b10] # /usr/src/tensorrt/bin/trtexec --onnx=/home/jetson/markus-occufly/onnx/occufly_dav2s_518x784.onnx --saveEngine=/home/jetson/markus-occufly/engines/518x784_fp32.engine --memPoolSize=workspace:4G --skipInference
+[12/14/2026-07:49:03] [I] TF32 is enabled by default. Add --noTF32 flag to further improve accuracy with some performance cost.
+[12/14/2026-07:49:03] [I] === Model Options ===
+[12/14/2026-07:49:03] [I] Format: ONNX
+[12/14/2026-07:49:03] [I] Model: /home/jetson/markus-occufly/onnx/occufly_dav2s_518x784.onnx
+[12/14/2026-07:49:03] [I] Output:
+[12/14/2026-07:49:03] [I] === Build Options ===
+[12/14/2026-07:49:03] [I] Memory Pools: workspace: 4096 MiB, dlaSRAM: default, dlaLocalDRAM: default, dlaGlobalDRAM: default, tacticSharedMem: default
+[12/14/2026-07:49:03] [I] avgTiming: 8
+[12/14/2026-07:49:03] [I] Precision: FP32
+[12/14/2026-07:49:03] [I] LayerPrecisions: 
+[12/14/2026-07:49:03] [I] Layer Device Types: 
+[12/14/2026-07:49:03] [I] Decomposable Attentions: 
+[12/14/2026-07:49:03] [I] Calibration: 
+[12/14/2026-07:49:03] [I] Refit: Disabled
+[12/14/2026-07:49:03] [I] Strip weights: Disabled
+[12/14/2026-07:49:03] [I] Version Compatible: Disabled
+[12/14/2026-07:49:03] [I] ONNX Plugin InstanceNorm: Disabled
+[12/14/2026-07:49:03] [I] ONNX kENABLE_UINT8_AND_ASYMMETRIC_QUANTIZATION_DLA flag: Disabled
+[12/14/2026-07:49:03] [I] ONNX kREPORT_CAPABILITY_DLA flag: Disabled
+[12/14/2026-07:49:03] [I] ONNX kADJUST_FOR_DLA flag: Disabled
+[12/14/2026-07:49:03] [I] ONNX kENABLE_PLUGIN_OVERRIDE flag: Disabled
+[12/14/2026-07:49:03] [I] TensorRT runtime: full
+[12/14/2026-07:49:03] [I] Lean DLL Path: 
+[12/14/2026-07:49:03] [I] Tempfile Controls: { in_memory: allow, temporary: allow }
+[12/14/2026-07:49:03] [I] Exclude Lean Runtime: Disabled
+[12/14/2026-07:49:03] [I] Sparsity: Disabled
+[12/14/2026-07:49:03] [I] Safe mode: Disabled
+[12/14/2026-07:49:03] [I] Build DLA standalone loadable: Disabled
+[12/14/2026-07:49:03] [I] Allow GPU fallback for DLA: Disabled
+[12/14/2026-07:49:03] [I] DirectIO mode: Disabled
+[12/14/2026-07:49:03] [I] Restricted mode: Disabled
+[12/14/2026-07:49:03] [I] Skip inference: Enabled
+[12/14/2026-07:49:03] [I] Save engine: /home/jetson/markus-occufly/engines/518x784_fp32.engine
+[12/14/2026-07:49:03] [I] Load engine: 
+[12/14/2026-07:49:03] [I] Profiling verbosity: 0
+[12/14/2026-07:49:03] [I] Tactic sources: Using default tactic sources
+[12/14/2026-07:49:03] [I] timingCacheMode: local
+[12/14/2026-07:49:03] [I] timingCacheFile: 
+[12/14/2026-07:49:03] [I] Enable Compilation Cache: Enabled
+[12/14/2026-07:49:03] [I] Enable Monitor Memory: Disabled
+[12/14/2026-07:49:03] [I] CPU Only Mode: Disabled
+[12/14/2026-07:49:03] [I] errorOnTimingCacheMiss: Disabled
+[12/14/2026-07:49:03] [I] Preview Features: Use default preview flags.
+[12/14/2026-07:49:03] [I] MaxAuxStreams: -1
+[12/14/2026-07:49:03] [I] BuilderOptimizationLevel: -1
+[12/14/2026-07:49:03] [I] MaxTactics: -1
+[12/14/2026-07:49:03] [I] Calibration Profile Index: 0
+[12/14/2026-07:49:03] [I] Weight Streaming: Disabled
+[12/14/2026-07:49:03] [I] Runtime Platform: Same As Build
+[12/14/2026-07:49:03] [I] Debug Tensors: 
+[12/14/2026-07:49:03] [I] Distributive Independence: Disabled
+[12/14/2026-07:49:03] [I] Mark Unfused Tensors As Debug Tensors: Disabled
+[12/14/2026-07:49:03] [I] Input(s)s format: fp32:CHW
+[12/14/2026-07:49:03] [I] Output(s)s format: fp32:CHW
+[12/14/2026-07:49:03] [I] Input build shapes: model
+[12/14/2026-07:49:03] [I] Input calibration shapes: model
+[12/14/2026-07:49:03] [I] === System Options ===
+[12/14/2026-07:49:03] [I] Device: 0
+[12/14/2026-07:49:03] [I] DLACore: 
+[12/14/2026-07:49:03] [I] Loaded static plugins:
+[12/14/2026-07:49:03] [I] setPluginsToSerialize:
+[12/14/2026-07:49:03] [I] dynamicPlugins:
+[12/14/2026-07:49:03] [I] ignoreParsedPluginLibs: 0
+[12/14/2026-07:49:03] [I] 
+[12/14/2026-07:49:03] [I] === Inference Options ===
+[12/14/2026-07:49:03] [I] Batch: Explicit
+[12/14/2026-07:49:03] [I] Input inference shapes: model
+[12/14/2026-07:49:03] [I] Iterations: 10
+[12/14/2026-07:49:03] [I] Duration: 3s (+ 200ms warm up)
+[12/14/2026-07:49:03] [I] Sleep time: 0ms
+[12/14/2026-07:49:03] [I] Idle time: 0ms
+[12/14/2026-07:49:03] [I] Inference Streams: 1
+[12/14/2026-07:49:03] [I] ExposeDMA: Disabled
+[12/14/2026-07:49:03] [I] Data transfers: Enabled
+[12/14/2026-07:49:03] [I] Spin-wait: Disabled
+[12/14/2026-07:49:03] [I] Multithreading: Disabled
+[12/14/2026-07:49:03] [I] CUDA Graph: Disabled
+[12/14/2026-07:49:03] [I] Separate profiling: Disabled
+[12/14/2026-07:49:03] [I] Time Deserialize: Disabled
+[12/14/2026-07:49:03] [I] Time Refit: Disabled
+[12/14/2026-07:49:03] [I] NVTX verbosity: 0
+[12/14/2026-07:49:03] [I] Persistent Cache Ratio: 0
+[12/14/2026-07:49:03] [I] Optimization Profile Index: 0
+[12/14/2026-07:49:03] [I] Weight Streaming Budget: 100.000000%
+[12/14/2026-07:49:03] [I] Inputs:
+[12/14/2026-07:49:03] [I] Debug Tensor Save Destinations:
+[12/14/2026-07:49:03] [I] Dump All Debug Tensor in Formats: 
+[12/14/2026-07:49:03] [I] === Reporting Options ===
+[12/14/2026-07:49:03] [I] Verbose: Disabled
+[12/14/2026-07:49:03] [I] Averages: 10 inferences
+[12/14/2026-07:49:03] [I] Percentiles: 90,95,99
+[12/14/2026-07:49:03] [I] Dump refittable layers:Disabled
+[12/14/2026-07:49:03] [I] Dump output: Disabled
+[12/14/2026-07:49:03] [I] Profile: Disabled
+[12/14/2026-07:49:03] [I] Export timing to JSON file: 
+[12/14/2026-07:49:03] [I] Export output to JSON file: 
+[12/14/2026-07:49:03] [I] Export profile to JSON file: 
+[12/14/2026-07:49:03] [I] 
+[12/14/2026-07:49:03] [I] === Device Information ===
+[12/14/2026-07:49:03] [I] Available Devices: 
+[12/14/2026-07:49:03] [I]   Device 0: "Orin" UUID: GPU-a99d5613-aafc-5f23-b5cf-0c21847c61b3
+[12/14/2026-07:49:03] [I] Selected Device: Orin
+[12/14/2026-07:49:03] [I] Selected Device ID: 0
+[12/14/2026-07:49:03] [I] Selected Device UUID: GPU-a99d5613-aafc-5f23-b5cf-0c21847c61b3
+[12/14/2026-07:49:03] [I] Compute Capability: 8.7
+[12/14/2026-07:49:03] [I] SMs: 8
+[12/14/2026-07:49:03] [I] Device Global Memory: 15537 MiB
+[12/14/2026-07:49:03] [I] Shared Memory per SM: 164 KiB
+[12/14/2026-07:49:03] [I] Memory Bus Width: 256 bits (ECC disabled)
+[12/14/2026-07:49:03] [I] Application Compute Clock Rate: 1.173 GHz
+[12/14/2026-07:49:03] [I] Application Memory Clock Rate: 1.173 GHz
+[12/14/2026-07:49:03] [I] 
+[12/14/2026-07:49:03] [I] Note: The application clock rates do not reflect the actual clock rates that the GPU is currently running at.
+[12/14/2026-07:49:03] [I] 
+[12/14/2026-07:49:03] [I] TensorRT version: 10.16.2
+[12/14/2026-07:49:03] [I] Loading standard plugins
+[12/14/2026-07:49:03] [I] [TRT] [MemUsageChange] Init CUDA: CPU +0, GPU +0, now: CPU 24, GPU 3920 (MiB)
+[12/14/2026-07:49:04] [I] Start parsing network model.
+[12/14/2026-07:49:04] [I] [TRT] ----------------------------------------------------------------
+[12/14/2026-07:49:04] [I] [TRT] Input filename:   /home/jetson/markus-occufly/onnx/occufly_dav2s_518x784.onnx
+[12/14/2026-07:49:04] [I] [TRT] ONNX IR version:  0.0.8
+[12/14/2026-07:49:04] [I] [TRT] Opset version:    17
+[12/14/2026-07:49:04] [I] [TRT] Producer name:    pytorch
+[12/14/2026-07:49:04] [I] [TRT] Producer version: 2.14.1
+[12/14/2026-07:49:04] [I] [TRT] Domain:           
+[12/14/2026-07:49:04] [I] [TRT] Model version:    0
+[12/14/2026-07:49:04] [I] [TRT] Doc string:       
+[12/14/2026-07:49:04] [I] [TRT] ----------------------------------------------------------------
+[12/14/2026-07:49:04] [I] Finished parsing network model. Parse time: 0.106585
+[12/14/2026-07:49:04] [I] [TRT] [MemUsageChange] Init builder kernel library: CPU +199, GPU +196, now: CPU 587, GPU 4522 (MiB)
+[12/14/2026-07:49:04] [I] [TRT] Local timing cache in use. Profiling results in this builder pass will not be stored.
+[12/14/2026-07:49:05] [I] [TRT] Compiler backend is used during engine build.
+[12/14/2026-07:50:05] [I] [TRT] Detected 1 inputs and 1 output network tensors.
+[12/14/2026-07:50:06] [I] [TRT] Total Host Persistent Memory: 191408 bytes
+[12/14/2026-07:50:06] [I] [TRT] Total Device Persistent Memory: 181760 bytes
+[12/14/2026-07:50:06] [I] [TRT] Max Scratch Memory: 231741952 bytes
+[12/14/2026-07:50:06] [I] [TRT] [BlockAssignment] Started assigning block shifts. This will take 70 steps to complete.
+[12/14/2026-07:50:06] [I] [TRT] [BlockAssignment] Algorithm ShiftNTopDown took 4.22722ms to assign 10 blocks to 70 nodes requiring 307200000 bytes.
+[12/14/2026-07:50:06] [I] [TRT] Total Activation Memory: 307199488 bytes
+[12/14/2026-07:50:06] [I] [TRT] Total Weights Memory: 98910736 bytes
+[12/14/2026-07:50:06] [I] [TRT] Compiler backend is used during engine execution.
+[12/14/2026-07:50:06] [I] [TRT] Engine generation completed in 61.6523 seconds.
+[12/14/2026-07:50:06] [I] [TRT] [MemUsageStats] Peak memory usage of TRT CPU/GPU memory allocators: CPU 5 MiB, GPU 320 MiB
+[12/14/2026-07:50:06] [I] Created engine with size: 95.5748 MiB
+[12/14/2026-07:50:06] [I] Engine built in 62.3814 sec.
+[12/14/2026-07:50:06] [I] [TRT] Loaded engine size: 95 MiB
+[12/14/2026-07:50:06] [I] Engine deserialized in 0.0487514 sec.
+[12/14/2026-07:50:06] [I] Skipped inference phase since --skipInference is added.
+&&&& PASSED TensorRT.trtexec [TensorRT v101602] [b10] # /usr/src/tensorrt/bin/trtexec --onnx=/home/jetson/markus-occufly/onnx/occufly_dav2s_518x784.onnx --saveEngine=/home/jetson/markus-occufly/engines/518x784_fp32.engine --memPoolSize=workspace:4G --skipInference
